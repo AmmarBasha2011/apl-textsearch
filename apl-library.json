@@ -1,0 +1,20 @@
+{
+  "name": "textsearch",
+  "package": "textsearch",
+  "version": "1.0.0",
+  "title": "مكتبة textsearch — مكتبة textsearch للغة APL للغة APL",
+  "description": "مكتبة textsearch للغة APL. كلمات عربية للغة APL تلف حزمة textsearch.",
+  "entry": "textsearch_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "textsearch"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "textsearch"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-textsearch"
+}
